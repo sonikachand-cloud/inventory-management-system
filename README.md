@@ -1,16 +1,16 @@
-\# Inventory Management System
+# Inventory Management System
 
 A command-line app built with Python, MySQL and PyMySQL.
 
 
 
-\## Features
+## Features
 
 Add, view, update and delete products.
 
 
 
-\## How to run
+## How to run
 
 1\. Start your MySQL server.
 
